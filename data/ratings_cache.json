@@ -440,5 +440,48 @@
       "wish": 3327,
       "ok": true
     }
+  },
+  "1535847": {
+    "douban": {
+      "score": 6.8,
+      "votes": 995,
+      "url": "https://movie.douban.com/subject/36494168/",
+      "summary": null,
+      "ok": true
+    }
+  },
+  "1441786": {
+    "douban": {
+      "score": 8.1,
+      "votes": 566405,
+      "url": "https://movie.douban.com/subject/35575567/",
+      "summary": null,
+      "ok": true
+    },
+    "maoyan": {
+      "score": 8.8,
+      "url": "https://m.maoyan.com/films/1441786",
+      "intro": "《沙丘2》将会探索保罗·厄崔迪的传奇之旅，他与契妮和弗雷曼人联手，踏上对致其家毁人亡的阴谋者的复仇之路。当面对一生挚爱和已知宇宙命运之间的抉择时，他必须努力阻止只有他能预见的可怕的未来。",
+      "wish": 243718,
+      "ok": true
+    }
+  },
+  "1855083": {
+    "douban": {
+      "score": 8.3,
+      "votes": 5155,
+      "url": "https://movie.douban.com/subject/36778103/",
+      "summary": null,
+      "ok": true
+    }
+  },
+  "1825688": {
+    "douban": {
+      "score": 6.4,
+      "votes": 3165,
+      "url": "https://movie.douban.com/subject/36886420/",
+      "summary": null,
+      "ok": true
+    }
   }
 }
