@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated_at": "2026-12-05 22:38:32",
-    "date": "2026-12-06",
+    "updated_at": "2026-12-06 22:41:17",
+    "date": "2026-12-07",
     "year": 2026,
     "sources": [
       "apizero.cn（猫眼数据封装，Top10 明文当日票房）",
@@ -20,119 +20,29 @@
     }
   },
   "showing": {
-    "date": "2026-12-06",
-    "apizero_update": "2026-12-06 05:05:49",
+    "date": "2026-12-07",
+    "apizero_update": "2026-12-07 06:17:25",
     "list": [
       {
         "rank": 1,
-        "name": "魔法秘境",
-        "movieId": "1594939",
-        "daySalesWan": 79.78,
-        "daySalesYuan": 797800,
-        "totalBoxDesc": "3588.9万",
-        "totalBoxYuan": 35889000,
-        "boxRate": 12,
-        "showRate": 9.5,
-        "seatRate": 0.4,
-        "releaseDays": "上映10天",
-        "poster": "https://p0.pipi.cn/mediaplus/bigdata_mmdb_mmdbtask/e429586e4946e3b786d8a125542430e2a72b4.jpg?imageMogr2/thumbnail/2500x2500%3E",
-        "category": "动画",
-        "releaseDate": "2026-11-27",
-        "summary": "故事围绕一个不合群的少年及其母亲展开——少年发觉自己的“怪异特质”实则是潜藏的魔法天赋，随后两人意外闯入魔法肆意涌动的奇幻异界。",
-        "_source": "merged",
-        "dayAudience": 18419,
-        "daySession": 6603,
-        "zgFilmTotalSales": 35825700,
-        "mySumBoxDesc": null,
-        "mySumBoxYuan": null,
-        "ratings": {
-          "douban": {
-            "score": 7.0,
-            "votes": 5262,
-            "url": "https://movie.douban.com/subject/37503053/"
-          }
-        },
-        "intro": "故事围绕一个不合群的少年及其母亲展开——少年发觉自己的“怪异特质”实则是潜藏的魔法天赋，随后两人意外闯入魔法肆意涌动的奇幻异界。",
-        "intro_source": "猫眼"
-      },
-      {
-        "rank": 2,
-        "name": "泥面人",
-        "movieId": "1589333",
-        "daySalesWan": 71.05,
-        "daySalesYuan": 710500,
-        "totalBoxDesc": "4385.8万",
-        "totalBoxYuan": 43858000,
-        "boxRate": 10.7,
-        "showRate": 11,
-        "seatRate": 0.2,
-        "releaseDays": "上映10天",
-        "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585cc8bf87051114dc7995179357f0395.jpg?imageMogr2/quality/80",
-        "category": "科幻,犯罪",
-        "releaseDate": "2026-11-27",
-        "summary": "马特·哈根曾是哥谭街头一个出身平凡的少年，一路飞升为好莱坞当红巨星，却因当地黑帮头目的残暴行径惨遭毁容，星途戛然而止。马特被团队抛弃，一无所有之时，一种前沿疗法竟奇迹般帮他恢复了容貌…… 但也出乎意料地影响了他的心智，令他一步步走上了一条摧毁一切的复仇之路。",
-        "_source": "merged",
-        "dayAudience": 15681,
-        "daySession": 5949,
-        "zgFilmTotalSales": 43791500,
-        "mySumBoxDesc": null,
-        "mySumBoxYuan": null,
-        "ratings": {
-          "douban": {
-            "score": 7.9,
-            "votes": 7677,
-            "url": "https://movie.douban.com/subject/37154591/"
-          }
-        },
-        "intro": "马特·哈根曾是哥谭街头一个出身平凡的少年，一路飞升为好莱坞当红巨星，却因当地黑帮头目的残暴行径惨遭毁容，星途戛然而止。马特被团队抛弃，一无所有之时，一种前沿疗法竟奇迹般帮他恢复了容貌…… 但也出乎意料地影响了他的心智，令他一步步走上了一条摧毁一切的复仇之路。",
-        "intro_source": "猫眼"
-      },
-      {
-        "rank": 3,
-        "name": "西游记之真假美猴王",
-        "movieId": "1503022",
-        "daySalesWan": 59.5,
-        "daySalesYuan": 595000,
-        "totalBoxDesc": "639.4万",
-        "totalBoxYuan": 6394000,
-        "boxRate": 8.9,
-        "showRate": 10.8,
-        "seatRate": 0.3,
-        "releaseDays": "上映2天",
-        "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958143d65c26e387f07590c0bd7a56a9dc.jpg?imageMogr2/quality/80",
-        "category": "动画,神话,喜剧,冒险",
-        "releaseDate": "2026-12-05",
-        "summary": "一念成佛，一念成魔，齐天大圣再度归来！\n唐僧师徒四人西行途中，诡异妖云骤然降临，将悟空诱入迷局。失散五百年的六耳猕猴意外现身，昔日花果山兄弟久别重逢，却因信念相悖，站在了对立面。一场关于执念与救赎的终极对决，即将拉开帷幕！",
-        "_source": "merged",
-        "dayAudience": 16424,
-        "daySession": 6257,
-        "zgFilmTotalSales": 6340599,
-        "mySumBoxDesc": null,
-        "mySumBoxYuan": null,
-        "ratings": {},
-        "intro": "一念成佛，一念成魔，齐天大圣再度归来！\n唐僧师徒四人西行途中，诡异妖云骤然降临，将悟空诱入迷局。失散五百年的六耳猕猴意外现身，昔日花果山兄弟久别重逢，却因信念相悖，站在了对立面。一场关于执念与救赎的终极对决，即将拉开帷幕！",
-        "intro_source": "猫眼"
-      },
-      {
-        "rank": 4,
         "name": "悲惨世界",
         "movieId": "1855083",
-        "daySalesWan": 56.56,
-        "daySalesYuan": 565600,
-        "totalBoxDesc": "520.0万",
-        "totalBoxYuan": 5200000,
-        "boxRate": 8.5,
-        "showRate": 4.7,
-        "seatRate": 0.6,
-        "releaseDays": "上映3天",
+        "daySalesWan": 23.93,
+        "daySalesYuan": 239300,
+        "totalBoxDesc": "734.6万",
+        "totalBoxYuan": 7346000,
+        "boxRate": 19.2,
+        "showRate": 5.1,
+        "seatRate": 0.3,
+        "releaseDays": "上映4天",
         "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c8b09a125ce8014b1a658bd29826ce.png?imageMogr2/quality/80",
         "category": "剧情,历史,战争",
         "releaseDate": "2026-12-04",
         "summary": "雨果传世佳作，银幕必看经典！ \n风靡160余年的不朽名著，迎来原汁原味法国版！ 一块面包，服刑19年。出狱后，因受到感化，冉·阿让（文森特·林顿 饰）竟成为人人爱戴的市长。 他本可以重获新生，却意外让警长沙威（塔哈·拉希姆 饰）发现了隐藏身份并被追捕。但他早已承诺照顾贫苦女工芳汀（诺米·梅兰特 饰）的女儿珂赛特（梅根·诺瑟姆 饰）。在沙威的通缉下，冉·阿让只能带着珂赛特远走他乡。 多年后，珂赛特与青年马吕斯（瓦西里·施耐德 饰）相遇相爱。但一场街垒战却将众人推进了难以抗拒的命运漩涡…… \n改编自法国国宝级作家雨果的传世名著《悲惨世界》。",
         "_source": "merged",
-        "dayAudience": 13281,
-        "daySession": 5429,
-        "zgFilmTotalSales": 5186000,
+        "dayAudience": 5682,
+        "daySession": 3553,
+        "zgFilmTotalSales": 7382300,
         "mySumBoxDesc": null,
         "mySumBoxYuan": null,
         "ratings": {
@@ -146,62 +56,57 @@
         "intro_source": "猫眼"
       },
       {
-        "rank": 5,
-        "name": "沙丘2",
-        "movieId": "1441786",
-        "daySalesWan": 54.31,
-        "daySalesYuan": 543100,
-        "totalBoxDesc": "3.55亿",
-        "totalBoxYuan": 355000000,
-        "boxRate": 8.2,
-        "showRate": 0.5,
-        "seatRate": 1.4,
-        "releaseDays": "",
-        "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c4a16e33d69ea4021c5abaad142c6e.png?imageMogr2/quality/80",
-        "category": "科幻,动作,冒险,剧情",
-        "releaseDate": "2024-03-08",
-        "summary": "《沙丘2》将会探索保罗·厄崔迪的传奇之旅，他与契妮和弗雷曼人联手，踏上对致其家毁人亡的阴谋者的复仇之路。当面对一生挚爱和已知宇宙命运之间的抉择时，他必须努力阻止只有他能预见的可怕的未来。",
+        "rank": 2,
+        "name": "泥面人",
+        "movieId": "1589333",
+        "daySalesWan": 11.92,
+        "daySalesYuan": 119200,
+        "totalBoxDesc": "4810.4万",
+        "totalBoxYuan": 48104000,
+        "boxRate": 9.5,
+        "showRate": 12.5,
+        "seatRate": 0,
+        "releaseDays": "上映11天",
+        "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585cc8bf87051114dc7995179357f0395.jpg?imageMogr2/quality/80",
+        "category": "科幻,犯罪",
+        "releaseDate": "2026-11-27",
+        "summary": "马特·哈根曾是哥谭街头一个出身平凡的少年，一路飞升为好莱坞当红巨星，却因当地黑帮头目的残暴行径惨遭毁容，星途戛然而止。马特被团队抛弃，一无所有之时，一种前沿疗法竟奇迹般帮他恢复了容貌…… 但也出乎意料地影响了他的心智，令他一步步走上了一条摧毁一切的复仇之路。",
         "_source": "merged",
-        "dayAudience": 9346,
-        "daySession": 1227,
-        "zgFilmTotalSales": 355825199,
+        "dayAudience": 2686,
+        "daySession": 1513,
+        "zgFilmTotalSales": 48110200,
         "mySumBoxDesc": null,
         "mySumBoxYuan": null,
         "ratings": {
           "douban": {
-            "score": 8.1,
-            "votes": 566405,
-            "url": "https://movie.douban.com/subject/35575567/"
-          },
-          "maoyan": {
-            "score": 8.8,
-            "votes": null,
-            "url": "https://m.maoyan.com/films/1441786"
+            "score": 7.9,
+            "votes": 7677,
+            "url": "https://movie.douban.com/subject/37154591/"
           }
         },
-        "intro": "《沙丘2》将会探索保罗·厄崔迪的传奇之旅，他与契妮和弗雷曼人联手，踏上对致其家毁人亡的阴谋者的复仇之路。当面对一生挚爱和已知宇宙命运之间的抉择时，他必须努力阻止只有他能预见的可怕的未来。",
+        "intro": "马特·哈根曾是哥谭街头一个出身平凡的少年，一路飞升为好莱坞当红巨星，却因当地黑帮头目的残暴行径惨遭毁容，星途戛然而止。马特被团队抛弃，一无所有之时，一种前沿疗法竟奇迹般帮他恢复了容貌…… 但也出乎意料地影响了他的心智，令他一步步走上了一条摧毁一切的复仇之路。",
         "intro_source": "猫眼"
       },
       {
-        "rank": 6,
+        "rank": 3,
         "name": "喜欢了你一整个青春",
         "movieId": "1535847",
-        "daySalesWan": 49.28,
-        "daySalesYuan": 492800,
-        "totalBoxDesc": "712.3万",
-        "totalBoxYuan": 7123000,
+        "daySalesWan": 9.3,
+        "daySalesYuan": 93000,
+        "totalBoxDesc": "941.8万",
+        "totalBoxYuan": 9418000,
         "boxRate": 7.4,
-        "showRate": 12.8,
-        "seatRate": 0.2,
-        "releaseDays": "上映2天",
+        "showRate": 12.1,
+        "seatRate": 0,
+        "releaseDays": "上映3天",
         "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c3e777e15d593b69ac363543a1003a.jpeg?imageMogr2/quality/80",
         "category": "爱情,青春",
         "releaseDate": "2026-12-05",
         "summary": "和最爱的那个人做个约定吧，因为12月5日寓意着“要爱我”，我要你一直在，一直爱我！我们约定不仅要陪彼此走过青春，也要走过未来的岁岁年年！\n青春里的第一次喜欢，是一辈子都无法再体会的。小爱悄悄喜欢上了优等生路克，却因自卑始终不敢靠近，只能把心动藏在一次次小心翼翼的注视里。这场没说出口的心动，还是慢慢引起了路克的注意。或许是少了点勇气，或许是时机不对，让对的人也错过。\n喜欢一个人，就要有勇气让他知道，要把那句藏在心里的“要爱我”，勇敢说成“我爱你”！",
         "_source": "merged",
-        "dayAudience": 12096,
-        "daySession": 5849,
-        "zgFilmTotalSales": 7081000,
+        "dayAudience": 2251,
+        "daySession": 1395,
+        "zgFilmTotalSales": 9417700,
         "mySumBoxDesc": null,
         "mySumBoxYuan": null,
         "ratings": {
@@ -215,25 +120,62 @@
         "intro_source": "猫眼"
       },
       {
-        "rank": 7,
+        "rank": 4,
+        "name": "神探之痕迹",
+        "movieId": "1552906",
+        "daySalesWan": 9.3,
+        "daySalesYuan": 93000,
+        "totalBoxDesc": "7.98亿",
+        "totalBoxYuan": 798000000,
+        "boxRate": 7.4,
+        "showRate": 9.7,
+        "seatRate": 0,
+        "releaseDays": "上映68天",
+        "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429589aea4b81e327392a78653c491a0764b.jpg?imageMogr2/quality/80",
+        "category": "犯罪",
+        "releaseDate": "2026-10-01",
+        "summary": "1971冰城色魔案、1983特大杀人抢劫案、1998公交车爆炸案、2016系列强奸杀人案……从不被重视的技术员，到屡开先例的痕检专家，崔寻（张译 饰）潜心多年，坚守一线，与法医黄仁德（马丽 饰）、刑警王卫国（陈明昊 饰）等联手破获重案要案，创造多项世界先例。一双看穿迷雾的眼，一颗“为人民服务”的心，一段又一段艰难坎坷的路，不断寻找着真相与正义的痕迹……\n影片取材于真实案件，建议未成年人谨慎观看。",
+        "_source": "merged",
+        "dayAudience": 2281,
+        "daySession": 1165,
+        "zgFilmTotalSales": 798276700,
+        "mySumBoxDesc": null,
+        "mySumBoxYuan": null,
+        "ratings": {
+          "douban": {
+            "score": 6.8,
+            "votes": 46592,
+            "url": "https://movie.douban.com/subject/37247814/"
+          },
+          "maoyan": {
+            "score": 9.6,
+            "votes": null,
+            "url": "https://m.maoyan.com/films/1552906"
+          }
+        },
+        "intro": "1971冰城色魔案、1983特大杀人抢劫案、1998公交车爆炸案、2016系列强奸杀人案……从不被重视的技术员，到屡开先例的痕检专家，崔寻（张译 饰）潜心多年，坚守一线，与法医黄仁德（马丽 饰）、刑警王卫国（陈明昊 饰）等联手破获重案要案，创造多项世界先例。一双看穿迷雾的眼，一颗“为人民服务”的心，一段又一段艰难坎坷的路，不断寻找着真相与正义的痕迹……\n影片取材于真实案件，建议未成年人谨慎观看。",
+        "intro_source": "猫眼"
+      },
+      {
+        "rank": 5,
         "name": "饥饿游戏：收获日出",
         "movieId": "1528132",
-        "daySalesWan": 38.2,
-        "daySalesYuan": 382000,
-        "totalBoxDesc": "7906.1万",
-        "totalBoxYuan": 79061000,
+        "daySalesWan": 7.13,
+        "daySalesYuan": 71300,
+        "totalBoxDesc": "8108.9万",
+        "totalBoxYuan": 81089000,
         "boxRate": 5.7,
-        "showRate": 6.3,
-        "seatRate": 0.2,
-        "releaseDays": "上映17天",
+        "showRate": 7.1,
+        "seatRate": 0,
+        "releaseDays": "上映18天",
         "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c14d77e8b0777e1f3f892975303163.jpeg?imageMogr2/quality/80",
         "category": "动作,冒险,科幻",
         "releaseDate": "2026-11-20",
         "summary": "《饥饿游戏》系列最残酷大逃杀！美丽之下遍地杀机，48人绝境厮杀，只能活一个！一起见证反抗火种首次点燃，拼上系列最重要的拼图。\n\n故事回到影片《饥饿游戏》24年前，第50届饥饿游戏（第二届世纪极限赛）收割仪式开启，看似生机盎然的竞技场，实则步步杀机。贡品数量翻倍，存活难度升级！48名少男少女极限大逃杀，16岁的少年黑密斯·阿伯纳西被迫卷入死局，试图搏出一条生路……\n\n本作回归《饥饿游戏》系列灵魂角色黑密斯·阿伯纳西的命运起点，成为凯妮丝的导师之前，他经历了怎样的残酷命运，这场改变他一生的饥饿游戏，又如何悄然改写了施惠国的未来？",
         "_source": "merged",
-        "dayAudience": 7712,
-        "daySession": 3071,
-        "zgFilmTotalSales": 79032000,
+        "dayAudience": 1478,
+        "daySession": 822,
+        "zgFilmTotalSales": 81075100,
         "mySumBoxDesc": null,
         "mySumBoxYuan": null,
         "ratings": {
@@ -247,206 +189,25 @@
         "intro_source": "猫眼"
       },
       {
-        "rank": 8,
-        "name": "神探之痕迹",
-        "movieId": "1552906",
-        "daySalesWan": 36.92,
-        "daySalesYuan": 369200,
-        "totalBoxDesc": "7.94亿",
-        "totalBoxYuan": 794000000,
-        "boxRate": 5.5,
-        "showRate": 8.2,
-        "seatRate": 0.2,
-        "releaseDays": "上映67天",
-        "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429589aea4b81e327392a78653c491a0764b.jpg?imageMogr2/quality/80",
-        "category": "犯罪",
-        "releaseDate": "2026-10-01",
-        "summary": "1971冰城色魔案、1983特大杀人抢劫案、1998公交车爆炸案、2016系列强奸杀人案……从不被重视的技术员，到屡开先例的痕检专家，崔寻（张译 饰）潜心多年，坚守一线，与法医黄仁德（马丽 饰）、刑警王卫国（陈明昊 饰）等联手破获重案要案，创造多项世界先例。一双看穿迷雾的眼，一颗“为人民服务”的心，一段又一段艰难坎坷的路，不断寻找着真相与正义的痕迹……\n影片取材于真实案件，建议未成年人谨慎观看。",
-        "_source": "merged",
-        "dayAudience": 9090,
-        "daySession": 3668,
-        "zgFilmTotalSales": 794971900,
-        "mySumBoxDesc": null,
-        "mySumBoxYuan": null,
-        "ratings": {
-          "douban": {
-            "score": 6.8,
-            "votes": 46592,
-            "url": "https://movie.douban.com/subject/37247814/"
-          },
-          "maoyan": {
-            "score": 9.6,
-            "votes": null,
-            "url": "https://m.maoyan.com/films/1552906"
-          }
-        },
-        "intro": "1971冰城色魔案、1983特大杀人抢劫案、1998公交车爆炸案、2016系列强奸杀人案……从不被重视的技术员，到屡开先例的痕检专家，崔寻（张译 饰）潜心多年，坚守一线，与法医黄仁德（马丽 饰）、刑警王卫国（陈明昊 饰）等联手破获重案要案，创造多项世界先例。一双看穿迷雾的眼，一颗“为人民服务”的心，一段又一段艰难坎坷的路，不断寻找着真相与正义的痕迹……\n影片取材于真实案件，建议未成年人谨慎观看。",
-        "intro_source": "猫眼"
-      },
-      {
-        "rank": 9,
-        "name": "沙丘",
-        "movieId": "1164582",
-        "daySalesWan": 25.88,
-        "daySalesYuan": 258800,
-        "totalBoxDesc": "2.67亿",
-        "totalBoxYuan": 267000000,
-        "boxRate": 3.9,
-        "showRate": 0.1,
-        "seatRate": 1.9,
-        "releaseDays": "",
-        "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c4a16e34ea9e327b6b38781656d2e3.jpg?imageMogr2/quality/80",
-        "category": "科幻,冒险,动作",
-        "releaseDate": "2021-10-22",
-        "summary": "在一个被黄沙填满的星球上，存在着大量“香料”，它是人类进行星际旅行的关键，各大势力争相抢夺对香料的开采权，然而，这个星球的原住民弗雷曼人只能在一个又一个殖民者的手下辗转。在哈肯尼家族管理沙丘和弗雷曼人多年后，皇帝突然指派厄崔迪家族为新殖民者，真实目的却是想借哈肯尼家族之手除去势力日益强大的厄崔迪家族。在两大家族的战争后，厄崔迪家族遭遇了背叛，最终，仅有族长的儿子 保罗·厄崔迪 （ 提莫西·查拉梅 饰）和他的母亲杰西卡（ 丽贝卡·弗格森 饰）存活了下来，他们进入沙丘，加入了弗雷曼人 。保罗决定接受命运的指引，去保卫自己的家族和人民 。",
-        "_source": "merged",
-        "dayAudience": 4659,
-        "daySession": 501,
-        "zgFilmTotalSales": 267493700,
-        "mySumBoxDesc": null,
-        "mySumBoxYuan": null,
-        "ratings": {
-          "douban": {
-            "score": 7.7,
-            "votes": 791504,
-            "url": "https://movie.douban.com/subject/3001114/"
-          },
-          "maoyan": {
-            "score": 7.8,
-            "votes": null,
-            "url": "https://m.maoyan.com/films/1164582"
-          }
-        },
-        "intro": "在一个被黄沙填满的星球上，存在着大量“香料”，它是人类进行星际旅行的关键，各大势力争相抢夺对香料的开采权，然而，这个星球的原住民弗雷曼人只能在一个又一个殖民者的手下辗转。在哈肯尼家族管理沙丘和弗雷曼人多年后，皇帝突然指派厄崔迪家族为新殖民者，真实目的却是想借哈肯尼家族之手除去势力日益强大的厄崔迪家族。在两大家族的战争后，厄崔迪家族遭遇了背叛，最终，仅有族长的儿子 保罗·厄崔迪 （ 提莫西·查拉梅 饰）和他的母亲杰西卡（ 丽贝卡·弗格森 饰）存活了下来，他们进入沙丘，加入了弗雷曼人 。保罗决定接受命运的指引，去保卫自己的家族和人民 。",
-        "intro_source": "猫眼"
-      },
-      {
-        "rank": 10,
-        "name": "生化危机：爆发夜",
-        "movieId": "1586199",
-        "daySalesWan": 23.45,
-        "daySalesYuan": 234500,
-        "totalBoxDesc": "5.77亿",
-        "totalBoxYuan": 577000000,
-        "boxRate": 3.5,
-        "showRate": 6.1,
-        "seatRate": 0.2,
-        "releaseDays": "上映63天",
-        "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429589a7f0e32d818b24e552416d7ac11eb4.jpg?imageMogr2/quality/80",
-        "category": "惊悚,剧情,科幻",
-        "releaseDate": "2026-10-05",
-        "summary": "时隔九年，《生化危机》系列重返内地大银幕，生化异种肆虐，重启噩梦之源！“鬼才导演”扎克·克雷格纯血惊悚新作，准备好迎接这场极限求生挑战了吗？\n医疗速递员布莱恩（奥斯汀·艾布拉姆斯 饰）接到一项紧急委托，奉命奔赴浣熊市。然而派送途中却意外连连，让他猝不及防地深陷一场生化浩劫：变异恶犬疯狂扑杀，嗜血生物接连现身，未知病毒迅速蔓延，导致全城彻底失控……\n仅有一人、一枪、寥寥数发子弹的布莱恩，孤身穿行异种肆虐的城市，每向前行进一步，都有更加致命的下一关在等待着他。惊魂血夜，一个毫无主角光环的普通人，究竟能否冲破层层死局，活过这个疯狂失控的夜晚？而他所派送的神秘包裹，又与这场致命危机有着怎样的关联？\n（友情提示：未成年人谨慎选择观看）",
-        "_source": "merged",
-        "dayAudience": 5446,
-        "daySession": 2253,
-        "zgFilmTotalSales": 577871700,
-        "mySumBoxDesc": null,
-        "mySumBoxYuan": null,
-        "ratings": {
-          "douban": {
-            "score": 7.2,
-            "votes": 61610,
-            "url": "https://movie.douban.com/subject/37068446/"
-          }
-        },
-        "intro": "时隔九年，《生化危机》系列重返内地大银幕，生化异种肆虐，重启噩梦之源！“鬼才导演”扎克·克雷格纯血惊悚新作，准备好迎接这场极限求生挑战了吗？\n医疗速递员布莱恩（奥斯汀·艾布拉姆斯 饰）接到一项紧急委托，奉命奔赴浣熊市。然而派送途中却意外连连，让他猝不及防地深陷一场生化浩劫：变异恶犬疯狂扑杀，嗜血生物接连现身，未知病毒迅速蔓延，导致全城彻底失控……\n仅有一人、一枪、寥寥数发子弹的布莱恩，孤身穿行异种肆虐的城市，每向前行进一步，都有更加致命的下一关在等待着他。惊魂血夜，一个毫无主角光环的普通人，究竟能否冲破层层死局，活过这个疯狂失控的夜晚？而他所派送的神秘包裹，又与这场致命危机有着怎样的关联？\n（友情提示：未成年人谨慎选择观看）",
-        "intro_source": "猫眼"
-      }
-    ]
-  },
-  "yearly": {
-    "year": 2026,
-    "note": "近似口径：取在映影片累计总票房排序前十，非严格年度（含跨年上映影片的历史累计）。",
-    "list": [
-      {
-        "rank": 1,
-        "name": "神探之痕迹",
-        "movieId": "1552906",
-        "daySalesWan": 36.92,
-        "daySalesYuan": 369200,
-        "totalBoxDesc": "7.94亿",
-        "totalBoxYuan": 794000000,
-        "boxRate": 5.5,
-        "showRate": 8.2,
-        "seatRate": 0.2,
-        "releaseDays": "上映67天",
-        "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429589aea4b81e327392a78653c491a0764b.jpg?imageMogr2/quality/80",
-        "category": "犯罪",
-        "releaseDate": "2026-10-01",
-        "summary": "1971冰城色魔案、1983特大杀人抢劫案、1998公交车爆炸案、2016系列强奸杀人案……从不被重视的技术员，到屡开先例的痕检专家，崔寻（张译 饰）潜心多年，坚守一线，与法医黄仁德（马丽 饰）、刑警王卫国（陈明昊 饰）等联手破获重案要案，创造多项世界先例。一双看穿迷雾的眼，一颗“为人民服务”的心，一段又一段艰难坎坷的路，不断寻找着真相与正义的痕迹……\n影片取材于真实案件，建议未成年人谨慎观看。",
-        "_source": "merged",
-        "dayAudience": 9090,
-        "daySession": 3668,
-        "zgFilmTotalSales": 794971900,
-        "mySumBoxDesc": null,
-        "mySumBoxYuan": null,
-        "ratings": {
-          "douban": {
-            "score": 6.8,
-            "votes": 46592,
-            "url": "https://movie.douban.com/subject/37247814/"
-          },
-          "maoyan": {
-            "score": 9.6,
-            "votes": null,
-            "url": "https://m.maoyan.com/films/1552906"
-          }
-        },
-        "intro": "1971冰城色魔案、1983特大杀人抢劫案、1998公交车爆炸案、2016系列强奸杀人案……从不被重视的技术员，到屡开先例的痕检专家，崔寻（张译 饰）潜心多年，坚守一线，与法医黄仁德（马丽 饰）、刑警王卫国（陈明昊 饰）等联手破获重案要案，创造多项世界先例。一双看穿迷雾的眼，一颗“为人民服务”的心，一段又一段艰难坎坷的路，不断寻找着真相与正义的痕迹……\n影片取材于真实案件，建议未成年人谨慎观看。",
-        "intro_source": "猫眼"
-      },
-      {
-        "rank": 2,
-        "name": "生化危机：爆发夜",
-        "movieId": "1586199",
-        "daySalesWan": 23.45,
-        "daySalesYuan": 234500,
-        "totalBoxDesc": "5.77亿",
-        "totalBoxYuan": 577000000,
-        "boxRate": 3.5,
-        "showRate": 6.1,
-        "seatRate": 0.2,
-        "releaseDays": "上映63天",
-        "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429589a7f0e32d818b24e552416d7ac11eb4.jpg?imageMogr2/quality/80",
-        "category": "惊悚,剧情,科幻",
-        "releaseDate": "2026-10-05",
-        "summary": "时隔九年，《生化危机》系列重返内地大银幕，生化异种肆虐，重启噩梦之源！“鬼才导演”扎克·克雷格纯血惊悚新作，准备好迎接这场极限求生挑战了吗？\n医疗速递员布莱恩（奥斯汀·艾布拉姆斯 饰）接到一项紧急委托，奉命奔赴浣熊市。然而派送途中却意外连连，让他猝不及防地深陷一场生化浩劫：变异恶犬疯狂扑杀，嗜血生物接连现身，未知病毒迅速蔓延，导致全城彻底失控……\n仅有一人、一枪、寥寥数发子弹的布莱恩，孤身穿行异种肆虐的城市，每向前行进一步，都有更加致命的下一关在等待着他。惊魂血夜，一个毫无主角光环的普通人，究竟能否冲破层层死局，活过这个疯狂失控的夜晚？而他所派送的神秘包裹，又与这场致命危机有着怎样的关联？\n（友情提示：未成年人谨慎选择观看）",
-        "_source": "merged",
-        "dayAudience": 5446,
-        "daySession": 2253,
-        "zgFilmTotalSales": 577871700,
-        "mySumBoxDesc": null,
-        "mySumBoxYuan": null,
-        "ratings": {
-          "douban": {
-            "score": 7.2,
-            "votes": 61610,
-            "url": "https://movie.douban.com/subject/37068446/"
-          }
-        },
-        "intro": "时隔九年，《生化危机》系列重返内地大银幕，生化异种肆虐，重启噩梦之源！“鬼才导演”扎克·克雷格纯血惊悚新作，准备好迎接这场极限求生挑战了吗？\n医疗速递员布莱恩（奥斯汀·艾布拉姆斯 饰）接到一项紧急委托，奉命奔赴浣熊市。然而派送途中却意外连连，让他猝不及防地深陷一场生化浩劫：变异恶犬疯狂扑杀，嗜血生物接连现身，未知病毒迅速蔓延，导致全城彻底失控……\n仅有一人、一枪、寥寥数发子弹的布莱恩，孤身穿行异种肆虐的城市，每向前行进一步，都有更加致命的下一关在等待着他。惊魂血夜，一个毫无主角光环的普通人，究竟能否冲破层层死局，活过这个疯狂失控的夜晚？而他所派送的神秘包裹，又与这场致命危机有着怎样的关联？\n（友情提示：未成年人谨慎选择观看）",
-        "intro_source": "猫眼"
-      },
-      {
-        "rank": 3,
+        "rank": 6,
         "name": "沙丘2",
         "movieId": "1441786",
-        "daySalesWan": 54.31,
-        "daySalesYuan": 543100,
-        "totalBoxDesc": "3.55亿",
-        "totalBoxYuan": 355000000,
-        "boxRate": 8.2,
-        "showRate": 0.5,
-        "seatRate": 1.4,
+        "daySalesWan": 6.72,
+        "daySalesYuan": 67200,
+        "totalBoxDesc": "3.56亿",
+        "totalBoxYuan": 356000000,
+        "boxRate": 5.4,
+        "showRate": 0.4,
+        "seatRate": 0.2,
         "releaseDays": "",
         "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c4a16e33d69ea4021c5abaad142c6e.png?imageMogr2/quality/80",
         "category": "科幻,动作,冒险,剧情",
         "releaseDate": "2024-03-08",
         "summary": "《沙丘2》将会探索保罗·厄崔迪的传奇之旅，他与契妮和弗雷曼人联手，踏上对致其家毁人亡的阴谋者的复仇之路。当面对一生挚爱和已知宇宙命运之间的抉择时，他必须努力阻止只有他能预见的可怕的未来。",
         "_source": "merged",
-        "dayAudience": 9346,
-        "daySession": 1227,
-        "zgFilmTotalSales": 355825199,
+        "dayAudience": 1124,
+        "daySession": 492,
+        "zgFilmTotalSales": 356450300,
         "mySumBoxDesc": null,
         "mySumBoxYuan": null,
         "ratings": {
@@ -465,62 +226,320 @@
         "intro_source": "猫眼"
       },
       {
-        "rank": 4,
-        "name": "沙丘",
-        "movieId": "1164582",
-        "daySalesWan": 25.88,
-        "daySalesYuan": 258800,
-        "totalBoxDesc": "2.67亿",
-        "totalBoxYuan": 267000000,
-        "boxRate": 3.9,
-        "showRate": 0.1,
-        "seatRate": 1.9,
-        "releaseDays": "",
-        "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c4a16e34ea9e327b6b38781656d2e3.jpg?imageMogr2/quality/80",
-        "category": "科幻,冒险,动作",
-        "releaseDate": "2021-10-22",
-        "summary": "在一个被黄沙填满的星球上，存在着大量“香料”，它是人类进行星际旅行的关键，各大势力争相抢夺对香料的开采权，然而，这个星球的原住民弗雷曼人只能在一个又一个殖民者的手下辗转。在哈肯尼家族管理沙丘和弗雷曼人多年后，皇帝突然指派厄崔迪家族为新殖民者，真实目的却是想借哈肯尼家族之手除去势力日益强大的厄崔迪家族。在两大家族的战争后，厄崔迪家族遭遇了背叛，最终，仅有族长的儿子 保罗·厄崔迪 （ 提莫西·查拉梅 饰）和他的母亲杰西卡（ 丽贝卡·弗格森 饰）存活了下来，他们进入沙丘，加入了弗雷曼人 。保罗决定接受命运的指引，去保卫自己的家族和人民 。",
+        "rank": 7,
+        "name": "魔法秘境",
+        "movieId": "1594939",
+        "daySalesWan": 5.39,
+        "daySalesYuan": 53900,
+        "totalBoxDesc": "3957.2万",
+        "totalBoxYuan": 39572000,
+        "boxRate": 4.3,
+        "showRate": 7,
+        "seatRate": 0,
+        "releaseDays": "上映11天",
+        "poster": "https://p0.pipi.cn/mediaplus/bigdata_mmdb_mmdbtask/e429586e4946e3b786d8a125542430e2a72b4.jpg?imageMogr2/thumbnail/2500x2500%3E",
+        "category": "动画",
+        "releaseDate": "2026-11-27",
+        "summary": "故事围绕一个不合群的少年及其母亲展开——少年发觉自己的“怪异特质”实则是潜藏的魔法天赋，随后两人意外闯入魔法肆意涌动的奇幻异界。",
         "_source": "merged",
-        "dayAudience": 4659,
-        "daySession": 501,
-        "zgFilmTotalSales": 267493700,
+        "dayAudience": 1172,
+        "daySession": 665,
+        "zgFilmTotalSales": 39581700,
         "mySumBoxDesc": null,
         "mySumBoxYuan": null,
         "ratings": {
           "douban": {
-            "score": 7.7,
-            "votes": 791504,
-            "url": "https://movie.douban.com/subject/3001114/"
-          },
-          "maoyan": {
-            "score": 7.8,
-            "votes": null,
-            "url": "https://m.maoyan.com/films/1164582"
+            "score": 7.0,
+            "votes": 5262,
+            "url": "https://movie.douban.com/subject/37503053/"
           }
         },
-        "intro": "在一个被黄沙填满的星球上，存在着大量“香料”，它是人类进行星际旅行的关键，各大势力争相抢夺对香料的开采权，然而，这个星球的原住民弗雷曼人只能在一个又一个殖民者的手下辗转。在哈肯尼家族管理沙丘和弗雷曼人多年后，皇帝突然指派厄崔迪家族为新殖民者，真实目的却是想借哈肯尼家族之手除去势力日益强大的厄崔迪家族。在两大家族的战争后，厄崔迪家族遭遇了背叛，最终，仅有族长的儿子 保罗·厄崔迪 （ 提莫西·查拉梅 饰）和他的母亲杰西卡（ 丽贝卡·弗格森 饰）存活了下来，他们进入沙丘，加入了弗雷曼人 。保罗决定接受命运的指引，去保卫自己的家族和人民 。",
+        "intro": "故事围绕一个不合群的少年及其母亲展开——少年发觉自己的“怪异特质”实则是潜藏的魔法天赋，随后两人意外闯入魔法肆意涌动的奇幻异界。",
+        "intro_source": "猫眼"
+      },
+      {
+        "rank": 8,
+        "name": "2026艺术新作·冬暖主题影展",
+        "movieId": null,
+        "daySalesWan": null,
+        "daySalesYuan": 53099,
+        "cumYuan": 705400,
+        "dayAudience": 714,
+        "daySession": 8,
+        "boxRate": null,
+        "poster": null,
+        "category": null,
+        "releaseDate": null,
+        "summary": null,
+        "_source": "zgdypw",
+        "ratings": {},
+        "intro": null,
+        "intro_source": null
+      },
+      {
+        "rank": 9,
+        "name": "密档",
+        "movieId": "1365174",
+        "daySalesWan": 4.96,
+        "daySalesYuan": 49600,
+        "totalBoxDesc": "2337.5万",
+        "totalBoxYuan": 23375000,
+        "boxRate": 3.9,
+        "showRate": 0.1,
+        "seatRate": 64.8,
+        "releaseDays": "",
+        "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958bff87051f87b3e79446a31130610a99.jpg?imageMogr2/quality/80",
+        "category": "剧情,悬疑",
+        "releaseDate": "2026-08-28",
+        "summary": "电影《密档》以纪实还原性手法，讲述了守护我党机密档案的故事，由郑大圣执导。1942 年上海沦陷，风雨如晦，小沙渡路五十二号石库门深宅，悄然藏纳整批我党机要卷宗。日伪窥伺林立，周遭敌我难辨，方寸院落，处处暗藏生死危局。地下党员徐书亭（袁弘 饰）与妻子沈玉琳（李妍锡 饰）临危受命，隐于市井人海，恰如沧海滴水，在颠沛乱世中以身赴险，用生命守护希望的火种。",
+        "_source": "merged",
+        "dayAudience": 624,
+        "daySession": 5,
+        "zgFilmTotalSales": 23401600,
+        "mySumBoxDesc": null,
+        "mySumBoxYuan": null,
+        "ratings": {
+          "douban": {
+            "score": 6.6,
+            "votes": 2067,
+            "url": "https://movie.douban.com/subject/35209727/"
+          }
+        },
+        "intro": "电影《密档》以纪实还原性手法，讲述了守护我党机密档案的故事，由郑大圣执导。1942 年上海沦陷，风雨如晦，小沙渡路五十二号石库门深宅，悄然藏纳整批我党机要卷宗。日伪窥伺林立，周遭敌我难辨，方寸院落，处处暗藏生死危局。地下党员徐书亭（袁弘 饰）与妻子沈玉琳（李妍锡 饰）临危受命，隐于市井人海，恰如沧海滴水，在颠沛乱世中以身赴险，用生命守护希望的火种。",
+        "intro_source": "猫眼"
+      },
+      {
+        "rank": 10,
+        "name": "生化危机：爆发夜",
+        "movieId": "1586199",
+        "daySalesWan": 4.57,
+        "daySalesYuan": 45700,
+        "totalBoxDesc": "5.79亿",
+        "totalBoxYuan": 579000000,
+        "boxRate": 3.6,
+        "showRate": 7.5,
+        "seatRate": 0,
+        "releaseDays": "上映64天",
+        "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429589a7f0e32d818b24e552416d7ac11eb4.jpg?imageMogr2/quality/80",
+        "category": "惊悚,剧情,科幻",
+        "releaseDate": "2026-10-05",
+        "summary": "时隔九年，《生化危机》系列重返内地大银幕，生化异种肆虐，重启噩梦之源！“鬼才导演”扎克·克雷格纯血惊悚新作，准备好迎接这场极限求生挑战了吗？\n医疗速递员布莱恩（奥斯汀·艾布拉姆斯 饰）接到一项紧急委托，奉命奔赴浣熊市。然而派送途中却意外连连，让他猝不及防地深陷一场生化浩劫：变异恶犬疯狂扑杀，嗜血生物接连现身，未知病毒迅速蔓延，导致全城彻底失控……\n仅有一人、一枪、寥寥数发子弹的布莱恩，孤身穿行异种肆虐的城市，每向前行进一步，都有更加致命的下一关在等待着他。惊魂血夜，一个毫无主角光环的普通人，究竟能否冲破层层死局，活过这个疯狂失控的夜晚？而他所派送的神秘包裹，又与这场致命危机有着怎样的关联？\n（友情提示：未成年人谨慎选择观看）",
+        "_source": "merged",
+        "dayAudience": 1060,
+        "daySession": 559,
+        "zgFilmTotalSales": 579748800,
+        "mySumBoxDesc": null,
+        "mySumBoxYuan": null,
+        "ratings": {
+          "douban": {
+            "score": 7.2,
+            "votes": 61610,
+            "url": "https://movie.douban.com/subject/37068446/"
+          }
+        },
+        "intro": "时隔九年，《生化危机》系列重返内地大银幕，生化异种肆虐，重启噩梦之源！“鬼才导演”扎克·克雷格纯血惊悚新作，准备好迎接这场极限求生挑战了吗？\n医疗速递员布莱恩（奥斯汀·艾布拉姆斯 饰）接到一项紧急委托，奉命奔赴浣熊市。然而派送途中却意外连连，让他猝不及防地深陷一场生化浩劫：变异恶犬疯狂扑杀，嗜血生物接连现身，未知病毒迅速蔓延，导致全城彻底失控……\n仅有一人、一枪、寥寥数发子弹的布莱恩，孤身穿行异种肆虐的城市，每向前行进一步，都有更加致命的下一关在等待着他。惊魂血夜，一个毫无主角光环的普通人，究竟能否冲破层层死局，活过这个疯狂失控的夜晚？而他所派送的神秘包裹，又与这场致命危机有着怎样的关联？\n（友情提示：未成年人谨慎选择观看）",
+        "intro_source": "猫眼"
+      },
+      {
+        "rank": 11,
+        "name": "欢迎来龙餐馆",
+        "movieId": "1462628",
+        "daySalesWan": 3.18,
+        "daySalesYuan": 31800,
+        "totalBoxDesc": "24.20亿",
+        "totalBoxYuan": 2420000000,
+        "boxRate": 2.5,
+        "showRate": 2.4,
+        "seatRate": 0.1,
+        "releaseDays": "",
+        "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958bf15d77e374c8014b14e835a8b1f345.jpg?imageMogr2/quality/80",
+        "category": "剧情,战争",
+        "releaseDate": "2026-08-11",
+        "summary": "含腾量100%！ 是熟悉的沈腾，也是从未见过的沈腾！\n颠覆式演绎东北大厨闯荡乱世\n《我不是药神》导演文牧野首部美食反战大片，手搓式匠心！\n“好好吃饭”四个字，说出口是关怀，吃进嘴是安稳。有爱有和平！\n\n东北大厨徐福（沈腾 饰）为养家还债，扛着炒锅跑去中东一家中餐馆做厨师。他亮出龙抬头、拔丝地瓜、宫保鸡丁等各色中华美食，和前台经理马俊生（蒋奇明 饰）一个掌勺一个揽客，愣是把无人问津的龙餐馆经营得风生水起！然而战争突然爆发，当地局势急转直下。乱世之中，各方势力轮番登场，徐福的命运将会何去何从？战火中的龙餐馆又将如何维系？\n\n正宗中国味，征服世界胃！\n地道龙餐馆，满满人情味！",
+        "_source": "apizero",
+        "mySumBoxDesc": null,
+        "mySumBoxYuan": null,
+        "ratings": {
+          "douban": {
+            "score": 8.7,
+            "votes": 613867,
+            "url": "https://movie.douban.com/subject/35811064/"
+          },
+          "maoyan": {
+            "score": 9.7,
+            "votes": null,
+            "url": "https://m.maoyan.com/films/1462628"
+          }
+        },
+        "intro": "含腾量100%！ 是熟悉的沈腾，也是从未见过的沈腾！\n颠覆式演绎东北大厨闯荡乱世\n《我不是药神》导演文牧野首部美食反战大片，手搓式匠心！\n“好好吃饭”四个字，说出口是关怀，吃进嘴是安稳。有爱有和平！\n\n东北大厨徐福（沈腾 饰）为养家还债，扛着炒锅跑去中东一家中餐馆做厨师。他亮出龙抬头、拔丝地瓜、宫保鸡丁等各色中华美食，和前台经理马俊生（蒋奇明 饰）一个掌勺一个揽客，愣是把无人问津的龙餐馆经营得风生水起！然而战争突然爆发，当地局势急转直下。乱世之中，各方势力轮番登场，徐福的命运将会何去何从？战火中的龙餐馆又将如何维系？\n\n正宗中国味，征服世界胃！\n地道龙餐馆，满满人情味！",
+        "intro_source": "猫眼"
+      }
+    ]
+  },
+  "yearly": {
+    "year": 2026,
+    "note": "近似口径：取在映影片累计总票房排序前十，非严格年度（含跨年上映影片的历史累计）。",
+    "list": [
+      {
+        "rank": 1,
+        "name": "欢迎来龙餐馆",
+        "movieId": "1462628",
+        "daySalesWan": 3.18,
+        "daySalesYuan": 31800,
+        "totalBoxDesc": "24.20亿",
+        "totalBoxYuan": 2420000000,
+        "boxRate": 2.5,
+        "showRate": 2.4,
+        "seatRate": 0.1,
+        "releaseDays": "",
+        "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958bf15d77e374c8014b14e835a8b1f345.jpg?imageMogr2/quality/80",
+        "category": "剧情,战争",
+        "releaseDate": "2026-08-11",
+        "summary": "含腾量100%！ 是熟悉的沈腾，也是从未见过的沈腾！\n颠覆式演绎东北大厨闯荡乱世\n《我不是药神》导演文牧野首部美食反战大片，手搓式匠心！\n“好好吃饭”四个字，说出口是关怀，吃进嘴是安稳。有爱有和平！\n\n东北大厨徐福（沈腾 饰）为养家还债，扛着炒锅跑去中东一家中餐馆做厨师。他亮出龙抬头、拔丝地瓜、宫保鸡丁等各色中华美食，和前台经理马俊生（蒋奇明 饰）一个掌勺一个揽客，愣是把无人问津的龙餐馆经营得风生水起！然而战争突然爆发，当地局势急转直下。乱世之中，各方势力轮番登场，徐福的命运将会何去何从？战火中的龙餐馆又将如何维系？\n\n正宗中国味，征服世界胃！\n地道龙餐馆，满满人情味！",
+        "_source": "apizero",
+        "mySumBoxDesc": null,
+        "mySumBoxYuan": null,
+        "ratings": {
+          "douban": {
+            "score": 8.7,
+            "votes": 613867,
+            "url": "https://movie.douban.com/subject/35811064/"
+          },
+          "maoyan": {
+            "score": 9.7,
+            "votes": null,
+            "url": "https://m.maoyan.com/films/1462628"
+          }
+        },
+        "intro": "含腾量100%！ 是熟悉的沈腾，也是从未见过的沈腾！\n颠覆式演绎东北大厨闯荡乱世\n《我不是药神》导演文牧野首部美食反战大片，手搓式匠心！\n“好好吃饭”四个字，说出口是关怀，吃进嘴是安稳。有爱有和平！\n\n东北大厨徐福（沈腾 饰）为养家还债，扛着炒锅跑去中东一家中餐馆做厨师。他亮出龙抬头、拔丝地瓜、宫保鸡丁等各色中华美食，和前台经理马俊生（蒋奇明 饰）一个掌勺一个揽客，愣是把无人问津的龙餐馆经营得风生水起！然而战争突然爆发，当地局势急转直下。乱世之中，各方势力轮番登场，徐福的命运将会何去何从？战火中的龙餐馆又将如何维系？\n\n正宗中国味，征服世界胃！\n地道龙餐馆，满满人情味！",
+        "intro_source": "猫眼"
+      },
+      {
+        "rank": 2,
+        "name": "神探之痕迹",
+        "movieId": "1552906",
+        "daySalesWan": 9.3,
+        "daySalesYuan": 93000,
+        "totalBoxDesc": "7.98亿",
+        "totalBoxYuan": 798000000,
+        "boxRate": 7.4,
+        "showRate": 9.7,
+        "seatRate": 0,
+        "releaseDays": "上映68天",
+        "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429589aea4b81e327392a78653c491a0764b.jpg?imageMogr2/quality/80",
+        "category": "犯罪",
+        "releaseDate": "2026-10-01",
+        "summary": "1971冰城色魔案、1983特大杀人抢劫案、1998公交车爆炸案、2016系列强奸杀人案……从不被重视的技术员，到屡开先例的痕检专家，崔寻（张译 饰）潜心多年，坚守一线，与法医黄仁德（马丽 饰）、刑警王卫国（陈明昊 饰）等联手破获重案要案，创造多项世界先例。一双看穿迷雾的眼，一颗“为人民服务”的心，一段又一段艰难坎坷的路，不断寻找着真相与正义的痕迹……\n影片取材于真实案件，建议未成年人谨慎观看。",
+        "_source": "merged",
+        "dayAudience": 2281,
+        "daySession": 1165,
+        "zgFilmTotalSales": 798276700,
+        "mySumBoxDesc": null,
+        "mySumBoxYuan": null,
+        "ratings": {
+          "douban": {
+            "score": 6.8,
+            "votes": 46592,
+            "url": "https://movie.douban.com/subject/37247814/"
+          },
+          "maoyan": {
+            "score": 9.6,
+            "votes": null,
+            "url": "https://m.maoyan.com/films/1552906"
+          }
+        },
+        "intro": "1971冰城色魔案、1983特大杀人抢劫案、1998公交车爆炸案、2016系列强奸杀人案……从不被重视的技术员，到屡开先例的痕检专家，崔寻（张译 饰）潜心多年，坚守一线，与法医黄仁德（马丽 饰）、刑警王卫国（陈明昊 饰）等联手破获重案要案，创造多项世界先例。一双看穿迷雾的眼，一颗“为人民服务”的心，一段又一段艰难坎坷的路，不断寻找着真相与正义的痕迹……\n影片取材于真实案件，建议未成年人谨慎观看。",
+        "intro_source": "猫眼"
+      },
+      {
+        "rank": 3,
+        "name": "生化危机：爆发夜",
+        "movieId": "1586199",
+        "daySalesWan": 4.57,
+        "daySalesYuan": 45700,
+        "totalBoxDesc": "5.79亿",
+        "totalBoxYuan": 579000000,
+        "boxRate": 3.6,
+        "showRate": 7.5,
+        "seatRate": 0,
+        "releaseDays": "上映64天",
+        "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429589a7f0e32d818b24e552416d7ac11eb4.jpg?imageMogr2/quality/80",
+        "category": "惊悚,剧情,科幻",
+        "releaseDate": "2026-10-05",
+        "summary": "时隔九年，《生化危机》系列重返内地大银幕，生化异种肆虐，重启噩梦之源！“鬼才导演”扎克·克雷格纯血惊悚新作，准备好迎接这场极限求生挑战了吗？\n医疗速递员布莱恩（奥斯汀·艾布拉姆斯 饰）接到一项紧急委托，奉命奔赴浣熊市。然而派送途中却意外连连，让他猝不及防地深陷一场生化浩劫：变异恶犬疯狂扑杀，嗜血生物接连现身，未知病毒迅速蔓延，导致全城彻底失控……\n仅有一人、一枪、寥寥数发子弹的布莱恩，孤身穿行异种肆虐的城市，每向前行进一步，都有更加致命的下一关在等待着他。惊魂血夜，一个毫无主角光环的普通人，究竟能否冲破层层死局，活过这个疯狂失控的夜晚？而他所派送的神秘包裹，又与这场致命危机有着怎样的关联？\n（友情提示：未成年人谨慎选择观看）",
+        "_source": "merged",
+        "dayAudience": 1060,
+        "daySession": 559,
+        "zgFilmTotalSales": 579748800,
+        "mySumBoxDesc": null,
+        "mySumBoxYuan": null,
+        "ratings": {
+          "douban": {
+            "score": 7.2,
+            "votes": 61610,
+            "url": "https://movie.douban.com/subject/37068446/"
+          }
+        },
+        "intro": "时隔九年，《生化危机》系列重返内地大银幕，生化异种肆虐，重启噩梦之源！“鬼才导演”扎克·克雷格纯血惊悚新作，准备好迎接这场极限求生挑战了吗？\n医疗速递员布莱恩（奥斯汀·艾布拉姆斯 饰）接到一项紧急委托，奉命奔赴浣熊市。然而派送途中却意外连连，让他猝不及防地深陷一场生化浩劫：变异恶犬疯狂扑杀，嗜血生物接连现身，未知病毒迅速蔓延，导致全城彻底失控……\n仅有一人、一枪、寥寥数发子弹的布莱恩，孤身穿行异种肆虐的城市，每向前行进一步，都有更加致命的下一关在等待着他。惊魂血夜，一个毫无主角光环的普通人，究竟能否冲破层层死局，活过这个疯狂失控的夜晚？而他所派送的神秘包裹，又与这场致命危机有着怎样的关联？\n（友情提示：未成年人谨慎选择观看）",
+        "intro_source": "猫眼"
+      },
+      {
+        "rank": 4,
+        "name": "沙丘2",
+        "movieId": "1441786",
+        "daySalesWan": 6.72,
+        "daySalesYuan": 67200,
+        "totalBoxDesc": "3.56亿",
+        "totalBoxYuan": 356000000,
+        "boxRate": 5.4,
+        "showRate": 0.4,
+        "seatRate": 0.2,
+        "releaseDays": "",
+        "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c4a16e33d69ea4021c5abaad142c6e.png?imageMogr2/quality/80",
+        "category": "科幻,动作,冒险,剧情",
+        "releaseDate": "2024-03-08",
+        "summary": "《沙丘2》将会探索保罗·厄崔迪的传奇之旅，他与契妮和弗雷曼人联手，踏上对致其家毁人亡的阴谋者的复仇之路。当面对一生挚爱和已知宇宙命运之间的抉择时，他必须努力阻止只有他能预见的可怕的未来。",
+        "_source": "merged",
+        "dayAudience": 1124,
+        "daySession": 492,
+        "zgFilmTotalSales": 356450300,
+        "mySumBoxDesc": null,
+        "mySumBoxYuan": null,
+        "ratings": {
+          "douban": {
+            "score": 8.1,
+            "votes": 566405,
+            "url": "https://movie.douban.com/subject/35575567/"
+          },
+          "maoyan": {
+            "score": 8.8,
+            "votes": null,
+            "url": "https://m.maoyan.com/films/1441786"
+          }
+        },
+        "intro": "《沙丘2》将会探索保罗·厄崔迪的传奇之旅，他与契妮和弗雷曼人联手，踏上对致其家毁人亡的阴谋者的复仇之路。当面对一生挚爱和已知宇宙命运之间的抉择时，他必须努力阻止只有他能预见的可怕的未来。",
         "intro_source": "猫眼"
       },
       {
         "rank": 5,
         "name": "饥饿游戏：收获日出",
         "movieId": "1528132",
-        "daySalesWan": 38.2,
-        "daySalesYuan": 382000,
-        "totalBoxDesc": "7906.1万",
-        "totalBoxYuan": 79061000,
+        "daySalesWan": 7.13,
+        "daySalesYuan": 71300,
+        "totalBoxDesc": "8108.9万",
+        "totalBoxYuan": 81089000,
         "boxRate": 5.7,
-        "showRate": 6.3,
-        "seatRate": 0.2,
-        "releaseDays": "上映17天",
+        "showRate": 7.1,
+        "seatRate": 0,
+        "releaseDays": "上映18天",
         "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c14d77e8b0777e1f3f892975303163.jpeg?imageMogr2/quality/80",
         "category": "动作,冒险,科幻",
         "releaseDate": "2026-11-20",
         "summary": "《饥饿游戏》系列最残酷大逃杀！美丽之下遍地杀机，48人绝境厮杀，只能活一个！一起见证反抗火种首次点燃，拼上系列最重要的拼图。\n\n故事回到影片《饥饿游戏》24年前，第50届饥饿游戏（第二届世纪极限赛）收割仪式开启，看似生机盎然的竞技场，实则步步杀机。贡品数量翻倍，存活难度升级！48名少男少女极限大逃杀，16岁的少年黑密斯·阿伯纳西被迫卷入死局，试图搏出一条生路……\n\n本作回归《饥饿游戏》系列灵魂角色黑密斯·阿伯纳西的命运起点，成为凯妮丝的导师之前，他经历了怎样的残酷命运，这场改变他一生的饥饿游戏，又如何悄然改写了施惠国的未来？",
         "_source": "merged",
-        "dayAudience": 7712,
-        "daySession": 3071,
-        "zgFilmTotalSales": 79032000,
+        "dayAudience": 1478,
+        "daySession": 822,
+        "zgFilmTotalSales": 81075100,
         "mySumBoxDesc": null,
         "mySumBoxYuan": null,
         "ratings": {
@@ -537,22 +556,22 @@
         "rank": 6,
         "name": "泥面人",
         "movieId": "1589333",
-        "daySalesWan": 71.05,
-        "daySalesYuan": 710500,
-        "totalBoxDesc": "4385.8万",
-        "totalBoxYuan": 43858000,
-        "boxRate": 10.7,
-        "showRate": 11,
-        "seatRate": 0.2,
-        "releaseDays": "上映10天",
+        "daySalesWan": 11.92,
+        "daySalesYuan": 119200,
+        "totalBoxDesc": "4810.4万",
+        "totalBoxYuan": 48104000,
+        "boxRate": 9.5,
+        "showRate": 12.5,
+        "seatRate": 0,
+        "releaseDays": "上映11天",
         "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585cc8bf87051114dc7995179357f0395.jpg?imageMogr2/quality/80",
         "category": "科幻,犯罪",
         "releaseDate": "2026-11-27",
         "summary": "马特·哈根曾是哥谭街头一个出身平凡的少年，一路飞升为好莱坞当红巨星，却因当地黑帮头目的残暴行径惨遭毁容，星途戛然而止。马特被团队抛弃，一无所有之时，一种前沿疗法竟奇迹般帮他恢复了容貌…… 但也出乎意料地影响了他的心智，令他一步步走上了一条摧毁一切的复仇之路。",
         "_source": "merged",
-        "dayAudience": 15681,
-        "daySession": 5949,
-        "zgFilmTotalSales": 43791500,
+        "dayAudience": 2686,
+        "daySession": 1513,
+        "zgFilmTotalSales": 48110200,
         "mySumBoxDesc": null,
         "mySumBoxYuan": null,
         "ratings": {
@@ -569,22 +588,22 @@
         "rank": 7,
         "name": "魔法秘境",
         "movieId": "1594939",
-        "daySalesWan": 79.78,
-        "daySalesYuan": 797800,
-        "totalBoxDesc": "3588.9万",
-        "totalBoxYuan": 35889000,
-        "boxRate": 12,
-        "showRate": 9.5,
-        "seatRate": 0.4,
-        "releaseDays": "上映10天",
+        "daySalesWan": 5.39,
+        "daySalesYuan": 53900,
+        "totalBoxDesc": "3957.2万",
+        "totalBoxYuan": 39572000,
+        "boxRate": 4.3,
+        "showRate": 7,
+        "seatRate": 0,
+        "releaseDays": "上映11天",
         "poster": "https://p0.pipi.cn/mediaplus/bigdata_mmdb_mmdbtask/e429586e4946e3b786d8a125542430e2a72b4.jpg?imageMogr2/thumbnail/2500x2500%3E",
         "category": "动画",
         "releaseDate": "2026-11-27",
         "summary": "故事围绕一个不合群的少年及其母亲展开——少年发觉自己的“怪异特质”实则是潜藏的魔法天赋，随后两人意外闯入魔法肆意涌动的奇幻异界。",
         "_source": "merged",
-        "dayAudience": 18419,
-        "daySession": 6603,
-        "zgFilmTotalSales": 35825700,
+        "dayAudience": 1172,
+        "daySession": 665,
+        "zgFilmTotalSales": 39581700,
         "mySumBoxDesc": null,
         "mySumBoxYuan": null,
         "ratings": {
@@ -599,24 +618,56 @@
       },
       {
         "rank": 8,
+        "name": "密档",
+        "movieId": "1365174",
+        "daySalesWan": 4.96,
+        "daySalesYuan": 49600,
+        "totalBoxDesc": "2337.5万",
+        "totalBoxYuan": 23375000,
+        "boxRate": 3.9,
+        "showRate": 0.1,
+        "seatRate": 64.8,
+        "releaseDays": "",
+        "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958bff87051f87b3e79446a31130610a99.jpg?imageMogr2/quality/80",
+        "category": "剧情,悬疑",
+        "releaseDate": "2026-08-28",
+        "summary": "电影《密档》以纪实还原性手法，讲述了守护我党机密档案的故事，由郑大圣执导。1942 年上海沦陷，风雨如晦，小沙渡路五十二号石库门深宅，悄然藏纳整批我党机要卷宗。日伪窥伺林立，周遭敌我难辨，方寸院落，处处暗藏生死危局。地下党员徐书亭（袁弘 饰）与妻子沈玉琳（李妍锡 饰）临危受命，隐于市井人海，恰如沧海滴水，在颠沛乱世中以身赴险，用生命守护希望的火种。",
+        "_source": "merged",
+        "dayAudience": 624,
+        "daySession": 5,
+        "zgFilmTotalSales": 23401600,
+        "mySumBoxDesc": null,
+        "mySumBoxYuan": null,
+        "ratings": {
+          "douban": {
+            "score": 6.6,
+            "votes": 2067,
+            "url": "https://movie.douban.com/subject/35209727/"
+          }
+        },
+        "intro": "电影《密档》以纪实还原性手法，讲述了守护我党机密档案的故事，由郑大圣执导。1942 年上海沦陷，风雨如晦，小沙渡路五十二号石库门深宅，悄然藏纳整批我党机要卷宗。日伪窥伺林立，周遭敌我难辨，方寸院落，处处暗藏生死危局。地下党员徐书亭（袁弘 饰）与妻子沈玉琳（李妍锡 饰）临危受命，隐于市井人海，恰如沧海滴水，在颠沛乱世中以身赴险，用生命守护希望的火种。",
+        "intro_source": "猫眼"
+      },
+      {
+        "rank": 9,
         "name": "喜欢了你一整个青春",
         "movieId": "1535847",
-        "daySalesWan": 49.28,
-        "daySalesYuan": 492800,
-        "totalBoxDesc": "712.3万",
-        "totalBoxYuan": 7123000,
+        "daySalesWan": 9.3,
+        "daySalesYuan": 93000,
+        "totalBoxDesc": "941.8万",
+        "totalBoxYuan": 9418000,
         "boxRate": 7.4,
-        "showRate": 12.8,
-        "seatRate": 0.2,
-        "releaseDays": "上映2天",
+        "showRate": 12.1,
+        "seatRate": 0,
+        "releaseDays": "上映3天",
         "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c3e777e15d593b69ac363543a1003a.jpeg?imageMogr2/quality/80",
         "category": "爱情,青春",
         "releaseDate": "2026-12-05",
         "summary": "和最爱的那个人做个约定吧，因为12月5日寓意着“要爱我”，我要你一直在，一直爱我！我们约定不仅要陪彼此走过青春，也要走过未来的岁岁年年！\n青春里的第一次喜欢，是一辈子都无法再体会的。小爱悄悄喜欢上了优等生路克，却因自卑始终不敢靠近，只能把心动藏在一次次小心翼翼的注视里。这场没说出口的心动，还是慢慢引起了路克的注意。或许是少了点勇气，或许是时机不对，让对的人也错过。\n喜欢一个人，就要有勇气让他知道，要把那句藏在心里的“要爱我”，勇敢说成“我爱你”！",
         "_source": "merged",
-        "dayAudience": 12096,
-        "daySession": 5849,
-        "zgFilmTotalSales": 7081000,
+        "dayAudience": 2251,
+        "daySession": 1395,
+        "zgFilmTotalSales": 9417700,
         "mySumBoxDesc": null,
         "mySumBoxYuan": null,
         "ratings": {
@@ -630,51 +681,25 @@
         "intro_source": "猫眼"
       },
       {
-        "rank": 9,
-        "name": "西游记之真假美猴王",
-        "movieId": "1503022",
-        "daySalesWan": 59.5,
-        "daySalesYuan": 595000,
-        "totalBoxDesc": "639.4万",
-        "totalBoxYuan": 6394000,
-        "boxRate": 8.9,
-        "showRate": 10.8,
-        "seatRate": 0.3,
-        "releaseDays": "上映2天",
-        "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958143d65c26e387f07590c0bd7a56a9dc.jpg?imageMogr2/quality/80",
-        "category": "动画,神话,喜剧,冒险",
-        "releaseDate": "2026-12-05",
-        "summary": "一念成佛，一念成魔，齐天大圣再度归来！\n唐僧师徒四人西行途中，诡异妖云骤然降临，将悟空诱入迷局。失散五百年的六耳猕猴意外现身，昔日花果山兄弟久别重逢，却因信念相悖，站在了对立面。一场关于执念与救赎的终极对决，即将拉开帷幕！",
-        "_source": "merged",
-        "dayAudience": 16424,
-        "daySession": 6257,
-        "zgFilmTotalSales": 6340599,
-        "mySumBoxDesc": null,
-        "mySumBoxYuan": null,
-        "ratings": {},
-        "intro": "一念成佛，一念成魔，齐天大圣再度归来！\n唐僧师徒四人西行途中，诡异妖云骤然降临，将悟空诱入迷局。失散五百年的六耳猕猴意外现身，昔日花果山兄弟久别重逢，却因信念相悖，站在了对立面。一场关于执念与救赎的终极对决，即将拉开帷幕！",
-        "intro_source": "猫眼"
-      },
-      {
         "rank": 10,
         "name": "悲惨世界",
         "movieId": "1855083",
-        "daySalesWan": 56.56,
-        "daySalesYuan": 565600,
-        "totalBoxDesc": "520.0万",
-        "totalBoxYuan": 5200000,
-        "boxRate": 8.5,
-        "showRate": 4.7,
-        "seatRate": 0.6,
-        "releaseDays": "上映3天",
+        "daySalesWan": 23.93,
+        "daySalesYuan": 239300,
+        "totalBoxDesc": "734.6万",
+        "totalBoxYuan": 7346000,
+        "boxRate": 19.2,
+        "showRate": 5.1,
+        "seatRate": 0.3,
+        "releaseDays": "上映4天",
         "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e429585c8b09a125ce8014b1a658bd29826ce.png?imageMogr2/quality/80",
         "category": "剧情,历史,战争",
         "releaseDate": "2026-12-04",
         "summary": "雨果传世佳作，银幕必看经典！ \n风靡160余年的不朽名著，迎来原汁原味法国版！ 一块面包，服刑19年。出狱后，因受到感化，冉·阿让（文森特·林顿 饰）竟成为人人爱戴的市长。 他本可以重获新生，却意外让警长沙威（塔哈·拉希姆 饰）发现了隐藏身份并被追捕。但他早已承诺照顾贫苦女工芳汀（诺米·梅兰特 饰）的女儿珂赛特（梅根·诺瑟姆 饰）。在沙威的通缉下，冉·阿让只能带着珂赛特远走他乡。 多年后，珂赛特与青年马吕斯（瓦西里·施耐德 饰）相遇相爱。但一场街垒战却将众人推进了难以抗拒的命运漩涡…… \n改编自法国国宝级作家雨果的传世名著《悲惨世界》。",
         "_source": "merged",
-        "dayAudience": 13281,
-        "daySession": 5429,
-        "zgFilmTotalSales": 5186000,
+        "dayAudience": 5682,
+        "daySession": 3553,
+        "zgFilmTotalSales": 7382300,
         "mySumBoxDesc": null,
         "mySumBoxYuan": null,
         "ratings": {
@@ -694,227 +719,220 @@
       {
         "rank": 1,
         "name": "上海市",
-        "salesYuan": 835100,
-        "audience": 15987,
-        "session": 4008
+        "salesYuan": 221200,
+        "audience": 3862,
+        "session": 1292
       },
       {
         "rank": 2,
         "name": "北京市",
-        "salesYuan": 730300,
-        "audience": 13314,
-        "session": 3303
+        "salesYuan": 91400,
+        "audience": 1987,
+        "session": 917
       },
       {
         "rank": 3,
         "name": "深圳市",
-        "salesYuan": 320700,
-        "audience": 6798,
-        "session": 2057
+        "salesYuan": 42300,
+        "audience": 968,
+        "session": 491
       },
       {
         "rank": 4,
         "name": "广州市",
-        "salesYuan": 248600,
-        "audience": 5908,
-        "session": 1813
+        "salesYuan": 41800,
+        "audience": 1011,
+        "session": 515
       },
       {
         "rank": 5,
         "name": "成都市",
-        "salesYuan": 179800,
-        "audience": 4638,
-        "session": 1609
+        "salesYuan": 35500,
+        "audience": 949,
+        "session": 512
       },
       {
         "rank": 6,
-        "name": "杭州市",
-        "salesYuan": 141800,
-        "audience": 3301,
-        "session": 1274
+        "name": "乌鲁木齐市",
+        "salesYuan": 32800,
+        "audience": 816,
+        "session": 277
       },
       {
         "rank": 7,
-        "name": "南京市",
-        "salesYuan": 137900,
-        "audience": 3632,
-        "session": 1102
+        "name": "武汉市",
+        "salesYuan": 25900,
+        "audience": 694,
+        "session": 377
       },
       {
         "rank": 8,
-        "name": "武汉市",
-        "salesYuan": 134400,
-        "audience": 3632,
-        "session": 1201
+        "name": "杭州市",
+        "salesYuan": 25600,
+        "audience": 605,
+        "session": 346
       },
       {
         "rank": 9,
-        "name": "苏州市",
-        "salesYuan": 122200,
-        "audience": 2929,
-        "session": 1047
+        "name": "天津市",
+        "salesYuan": 22500,
+        "audience": 616,
+        "session": 300
       },
       {
         "rank": 10,
-        "name": "天津市",
-        "salesYuan": 105399,
-        "audience": 2741,
-        "session": 985
+        "name": "南京市",
+        "salesYuan": 22400,
+        "audience": 612,
+        "session": 286
       }
     ],
     "chains": [
       {
         "rank": 1,
-        "name": "珠海横琴儒意电影院线有限公司",
-        "salesYuan": 1225200,
-        "audience": 28665,
-        "session": 8775
+        "name": "上海联和电影院线公司",
+        "salesYuan": 212700,
+        "audience": 3869,
+        "session": 1478
       },
       {
         "rank": 2,
-        "name": "上海联和电影院线公司",
-        "salesYuan": 841700,
-        "audience": 17718,
-        "session": 4846
+        "name": "珠海横琴儒意电影院线有限公司",
+        "salesYuan": 196300,
+        "audience": 4575,
+        "session": 2280
       },
       {
         "rank": 3,
         "name": "中影电影院线有限公司",
-        "salesYuan": 823500,
-        "audience": 19431,
-        "session": 7040
+        "salesYuan": 138500,
+        "audience": 3607,
+        "session": 1990
       },
       {
         "rank": 4,
         "name": "深圳市中影南方电影新干线有限公司",
-        "salesYuan": 578000,
-        "audience": 13786,
-        "session": 4801
+        "salesYuan": 95300,
+        "audience": 2373,
+        "session": 1287
       },
       {
         "rank": 5,
-        "name": "江苏幸福蓝海院线有限责任公司",
-        "salesYuan": 231000,
-        "audience": 6144,
-        "session": 2557
+        "name": "浙江时代电影院线股份有限公司",
+        "salesYuan": 42600,
+        "audience": 1078,
+        "session": 521
       },
       {
         "rank": 6,
-        "name": "广州金逸珠江电影院线有限公司",
-        "salesYuan": 201400,
-        "audience": 4755,
-        "session": 1754
+        "name": "江苏幸福蓝海院线有限责任公司",
+        "salesYuan": 41400,
+        "audience": 1186,
+        "session": 630
       },
       {
         "rank": 7,
-        "name": "北京新影联影业有限责任公司",
-        "salesYuan": 180300,
-        "audience": 2970,
-        "session": 646
+        "name": "广州金逸珠江电影院线有限公司",
+        "salesYuan": 36600,
+        "audience": 885,
+        "session": 503
       },
       {
         "rank": 8,
-        "name": "北京华夏联合电影院线",
-        "salesYuan": 175400,
-        "audience": 4986,
-        "session": 2173
+        "name": "横店影视股份有限公司",
+        "salesYuan": 34300,
+        "audience": 1039,
+        "session": 560
       },
       {
         "rank": 9,
-        "name": "横店影视股份有限公司",
-        "salesYuan": 172500,
-        "audience": 5256,
-        "session": 2298
+        "name": "北京华夏联合电影院线",
+        "salesYuan": 33700,
+        "audience": 953,
+        "session": 639
       },
       {
         "rank": 10,
-        "name": "浙江时代电影院线股份有限公司",
-        "salesYuan": 171300,
-        "audience": 4631,
-        "session": 2024
+        "name": "广东大地电影院线股份有限公司",
+        "salesYuan": 32599,
+        "audience": 960,
+        "session": 411
       }
     ],
     "cinemas": [
       {
         "rank": 1,
         "name": "上海市上海影城",
-        "salesYuan": 74600,
-        "audience": 991,
-        "session": 24
+        "salesYuan": 97000,
+        "audience": 1238,
+        "session": 16
       },
       {
         "rank": 2,
-        "name": "北京市顺义区盛世华纳国际影城",
-        "salesYuan": 70200,
-        "audience": 707,
-        "session": 15
+        "name": "黑龙江省佳木斯市星世利影城",
+        "salesYuan": 11600,
+        "audience": 313,
+        "session": 6
       },
       {
         "rank": 3,
-        "name": "中国电影博物馆",
-        "salesYuan": 63000,
-        "audience": 643,
-        "session": 12
+        "name": "北京广安门电影院",
+        "salesYuan": 11200,
+        "audience": 280,
+        "session": 7
       },
       {
         "rank": 4,
-        "name": "北京市朝阳区英皇三里屯太古里影院",
-        "salesYuan": 60199,
-        "audience": 845,
-        "session": 28
+        "name": "上海市浦东新区MOViEMOViE影城前滩太古里店",
+        "salesYuan": 10900,
+        "audience": 115,
+        "session": 11
       },
       {
         "rank": 5,
-        "name": "上海闵行区百丽宫影城万象城店",
-        "salesYuan": 56100,
-        "audience": 651,
-        "session": 17
+        "name": "东莞万达影城华南MALL店",
+        "salesYuan": 10100,
+        "audience": 180,
+        "session": 6
       },
       {
         "rank": 6,
-        "name": "东莞万达影城华南MALL店",
-        "salesYuan": 39400,
-        "audience": 742,
-        "session": 13
+        "name": "河北省石家庄市鹿泉区白鹿泉乡金棕榈影城西部长青店",
+        "salesYuan": 6000,
+        "audience": 119,
+        "session": 3
       },
       {
         "rank": 7,
-        "name": "北京百丽宫影院",
-        "salesYuan": 38200,
-        "audience": 403,
-        "session": 14
-      },
-      {
-        "rank": 8,
-        "name": "上海寰映影城大融城店",
-        "salesYuan": 33000,
-        "audience": 550,
-        "session": 32
-      },
-      {
-        "rank": 9,
-        "name": "广东省深圳市万象影城（深圳湾万象城旗舰店）",
-        "salesYuan": 31500,
-        "audience": 356,
+        "name": "上海大光明电影院",
+        "salesYuan": 5500,
+        "audience": 104,
         "session": 18
       },
       {
+        "rank": 8,
+        "name": "乌鲁木齐万达广场店",
+        "salesYuan": 4800,
+        "audience": 102,
+        "session": 26
+      },
+      {
+        "rank": 9,
+        "name": "上海市虹口区寰映影城太阳宫店",
+        "salesYuan": 4200,
+        "audience": 85,
+        "session": 10
+      },
+      {
         "rank": 10,
-        "name": "上海市浦东新区MOViEMOViE影城前滩太古里店",
-        "salesYuan": 30700,
-        "audience": 295,
-        "session": 20
+        "name": "北京市大兴区中影数字国际影城",
+        "salesYuan": 4100,
+        "audience": 102,
+        "session": 5
       }
     ]
   },
   "trend7": [
-    {
-      "date": "2026-11-30",
-      "boxYuan": 13504400,
-      "audience": 367723,
-      "session": 111787,
-      "cinemaCount": 10851
-    },
     {
       "date": "2026-12-01",
       "boxYuan": 12420500,
@@ -925,9 +943,9 @@
     {
       "date": "2026-12-02",
       "boxYuan": 11666300,
-      "audience": 312133,
-      "session": 100157,
-      "cinemaCount": 10738
+      "audience": 312135,
+      "session": 100158,
+      "cinemaCount": 10739
     },
     {
       "date": "2026-12-03",
@@ -938,31 +956,38 @@
     },
     {
       "date": "2026-12-04",
-      "boxYuan": 19789100,
-      "audience": 512637,
-      "session": 128558,
-      "cinemaCount": 11187
+      "boxYuan": 19789500,
+      "audience": 512649,
+      "session": 128564,
+      "cinemaCount": 11188
     },
     {
       "date": "2026-12-05",
-      "boxYuan": 52397500,
-      "audience": 1375719,
-      "session": 245208,
-      "cinemaCount": 11863
+      "boxYuan": 52468800,
+      "audience": 1377722,
+      "session": 245307,
+      "cinemaCount": 11865
+    },
+    {
+      "date": "2026-12-06",
+      "boxYuan": 37068300,
+      "audience": 970723,
+      "session": 207061,
+      "cinemaCount": 11655
     }
   ],
   "realtime": {
-    "box": 6094400,
-    "audience": 149690,
-    "session": 53163,
-    "service": 62.29,
-    "businessDay": "2026-12-06"
+    "box": 1167100,
+    "audience": 28911,
+    "session": 14529,
+    "service": 11.81,
+    "businessDay": "2026-12-07"
   },
   "day_total": {
-    "box": 6085800,
-    "audience": 149460,
-    "session": 53059,
-    "cinemaCount": 9202
+    "box": 1163800,
+    "audience": 28822,
+    "session": 14471,
+    "cinemaCount": 5822
   },
   "login_data": {
     "cinema_available": false,
