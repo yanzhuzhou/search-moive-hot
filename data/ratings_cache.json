@@ -433,6 +433,13 @@
     }
   },
   "78054": {
+    "douban": {
+      "score": 8.3,
+      "votes": 39423,
+      "url": "https://movie.douban.com/subject/36778103/",
+      "summary": null,
+      "ok": true
+    },
     "maoyan": {
       "score": 8.8,
       "url": "https://m.maoyan.com/films/78054",
